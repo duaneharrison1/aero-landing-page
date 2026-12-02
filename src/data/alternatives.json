@@ -1782,5 +1782,92 @@
     "Aero gives a transcript and summary of each session on every plan. Plans are limited by test sessions: 3 on Free, 5 on Basic, 10 on Solo and 20 on Pro."
    ]
   ]
+ },
+ {
+  "slug": "hotjar",
+  "name": "Hotjar",
+  "metaTitle": "Hotjar alternative for testing a prototype | Aero",
+  "description": "Hotjar is now part of Contentsquare and built for live websites. Aero is free to start and records people testing your prototype before launch.",
+  "h1": "A Hotjar alternative for testing a prototype",
+  "answer": "Hotjar is now part of Contentsquare, and it records visitors on a live website. Aero is for the step before launch: you put your prototype online, send one test link, and each session comes back recorded, transcribed and summarised, from $0 or $3 a month.",
+  "facts": [
+   "Free plan, no card",
+   "Monthly plans from $3",
+   "Works on a prototype, no code on your site"
+  ],
+  "chooseThem": [
+   "Your site is already live and you want heatmaps and session replays of real visitors.",
+   "You want surveys and feedback widgets on a live site.",
+   "You need to capture up to 200k sessions a month, which the Contentsquare Free plan lists."
+  ],
+  "chooseAero": [
+   "You haven’t launched yet and want to see people try a prototype.",
+   "You want a recording and a transcript of each person, with a summary.",
+   "You want to put a Figma file, Claude artifact or HTML page online without adding a tracking script."
+  ],
+  "rows": [
+   [
+    "Price",
+    "Free, then $3, $6 or $19 a month",
+    "Contentsquare Free is $0. Growth is listed from $39 a month. Pro and Enterprise are custom"
+   ],
+   [
+    "Free plan",
+    "Yes. Sites stay live for 7 days",
+    "Yes. Up to 200k sessions a month, 1 month of data"
+   ],
+   [
+    "Free trial",
+    "7 days on every paid plan",
+    "15 days on Growth, no card"
+   ],
+   [
+    "Built for",
+    "Testing a prototype before launch",
+    "Understanding visitors on a live website or app"
+   ],
+   [
+    "Puts a prototype online",
+    "Yes. Figma, Claude artifacts, ChatGPT canvases, Lovable, Bolt, v0 and HTML",
+    "Not stated"
+   ],
+   [
+    "Transcript of each session",
+    "Yes, on every plan",
+    "Not stated"
+   ],
+   [
+    "AI summaries",
+    "Yes, on every plan",
+    "Session replay and heatmap summaries are listed"
+   ]
+  ],
+  "notes": [
+   "Hotjar is now part of Contentsquare and you can’t sign up for it on its own. hotjar.com/pricing now redirects to Contentsquare’s pricing page, so the Hotjar column uses Contentsquare’s plans. Read on 2 Dec 2026. “Not stated” means the page didn’t say, not that Contentsquare can’t do it. Prices change, so check the Contentsquare pricing page."
+  ],
+  "sources": [
+   [
+    "Contentsquare pricing",
+    "https://contentsquare.com/pricing/"
+   ],
+   [
+    "Hotjar is now part of Contentsquare",
+    "https://support.contentsquare.com/hc/en-us/articles/37271913608721-Hotjar-is-now-part-of-Contentsquare"
+   ]
+  ],
+  "faq": [
+   [
+    "Is Hotjar still a separate product?",
+    "No. Hotjar is now part of Contentsquare, and its pricing page redirects to Contentsquare’s. Heatmaps, recordings and surveys are now on Contentsquare’s plans."
+   ],
+   [
+    "Can Hotjar test a prototype?",
+    "Contentsquare’s pricing page describes tools for live websites and apps: heatmaps, session replay and surveys. It doesn’t say it hosts a prototype for testing. Aero puts a prototype online and records people testing it."
+   ],
+   [
+    "Is there a free plan?",
+    "Yes on both. Contentsquare Free is $0 with up to 200k sessions a month. Aero Free is $0 with 3 test sessions, a transcript and summary of each, and sites that stay live for 7 days."
+   ]
+  ]
  }
 ]
