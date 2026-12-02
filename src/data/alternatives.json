@@ -1611,5 +1611,176 @@
     "No. You send the test link to your own testers. Userfeel can recruit from its panel, paid for in credits."
    ]
   ]
+ },
+ {
+  "slug": "dovetail",
+  "name": "Dovetail",
+  "metaTitle": "Dovetail alternative for testing a prototype | Aero",
+  "description": "Dovetail starts at $4,800 a year for 5 users. Aero starts free, puts a prototype online and records, transcribes and summarises each test.",
+  "h1": "A Dovetail alternative for testing a prototype",
+  "answer": "Dovetail is a research platform for analysing sessions and notes, from $4,800 a year. Aero is lighter: it puts your prototype online, you send one test link, and each session comes back already recorded, transcribed and summarised, from $0 or $3 a month.",
+  "facts": [
+   "Free plan, no card",
+   "Monthly plans from $3, no yearly contract",
+   "Recording, transcript and summary on every plan"
+  ],
+  "chooseThem": [
+   "You want one place to analyse research from many sources across a team.",
+   "You need the Silver or Gold plans for 25 or 100 or more users, which Dovetail sells through sales.",
+   "You want a research repository, not only a way to run and review prototype tests."
+  ],
+  "chooseAero": [
+   "You want to put a prototype online, send a link and review the sessions without a research platform.",
+   "You want to pay from $3 a month, not $4,800 a year.",
+   "You want the recording, transcript and summary made for you on every plan, including free."
+  ],
+  "rows": [
+   [
+    "Price",
+    "Free, then $3, $6 or $19 a month",
+    "Bronze $4,800 a year (currency not stated). Silver and Gold are “Talk to sales”"
+   ],
+   [
+    "Free plan",
+    "Yes. Sites stay live for 7 days",
+    "Not stated. A 30-day free trial of Gold is offered on the homepage"
+   ],
+   [
+    "Billing",
+    "Monthly, cancel any time",
+    "Bronze is annual, paid by card"
+   ],
+   [
+    "Users",
+    "Your testers open one test link",
+    "Bronze 5 users, Silver 25 or more, Gold 100 or more"
+   ],
+   [
+    "Recordings of testers",
+    "Yes, on every plan",
+    "Not stated"
+   ],
+   [
+    "Transcripts and summaries",
+    "Yes, on every plan",
+    "Appear in the plan table. Not stated per plan"
+   ],
+   [
+    "Puts a prototype online",
+    "Yes. Figma, Claude artifacts, ChatGPT canvases, Lovable, Bolt, v0 and HTML",
+    "Not stated"
+   ],
+   [
+    "Recruits participants or runs tests",
+    "You send the test link to your own testers",
+    "Not stated"
+   ]
+  ],
+  "notes": [
+   "Read from Dovetail’s own pricing page on 1 Dec 2026. “Not stated” means the page didn’t say, not that Dovetail can’t do it. Prices change, so check Dovetail’s pricing page."
+  ],
+  "sources": [
+   [
+    "Dovetail pricing",
+    "https://dovetail.com/pricing/"
+   ]
+  ],
+  "faq": [
+   [
+    "Is Dovetail a user testing tool?",
+    "Its pricing page describes a research platform with transcription and AI summaries, and doesn’t say whether it recruits participants or runs tests itself. Aero is for putting a prototype online and recording people trying it."
+   ],
+   [
+    "Does Dovetail have a free plan?",
+    "Its pricing page doesn’t list one. The homepage offers a free 30-day trial of Dovetail One Gold."
+   ],
+   [
+    "Do I get transcripts with Aero?",
+    "Yes, a transcript and summary of each session on every plan, including Free."
+   ]
+  ]
+ },
+ {
+  "slug": "looppanel",
+  "name": "Looppanel",
+  "metaTitle": "Looppanel alternative for testing a prototype | Aero",
+  "description": "Looppanel starts at $49 a month for 5 hours of transcription. Aero starts free and records and transcribes people testing your prototype.",
+  "h1": "A Looppanel alternative for testing a prototype",
+  "answer": "Looppanel is a tool for analysing research calls, from $49 a month. Aero covers the step before: it puts your prototype online, you send one test link, and each session comes back recorded, transcribed and summarised, from $0 or $3 a month.",
+  "facts": [
+   "Free plan, no card",
+   "Monthly plans from $3",
+   "Transcripts and summaries on every plan"
+  ],
+  "chooseThem": [
+   "You analyse interviews and calls you uploaded, and want auto-analysis and an AI that answers questions across them.",
+   "You need panel management to recruit participants, which Looppanel lists on Enterprise.",
+   "You have a team that needs 5 or more editors, which Pro includes."
+  ],
+  "chooseAero": [
+   "You want to put a prototype online and watch people try it, without uploading recordings.",
+   "You want a free plan, or $3 a month, not $49.",
+   "You don’t want transcription capped by hours or uploads."
+  ],
+  "rows": [
+   [
+    "Price",
+    "Free, then $3, $6 or $19 a month",
+    "Solo $49 a month or $540 a year, Pro $395 a month or $4,200 a year, Enterprise by quote. These are the list prices"
+   ],
+   [
+    "Free plan",
+    "Yes. Sites stay live for 7 days",
+    "A 15-day free trial on Solo. Pro and Enterprise are by demo"
+   ],
+   [
+    "Transcription limits",
+    "Transcript and summary of each session, on every plan",
+    "Solo: 5 hours and 5 uploads a month. Pro: 30 hours and 30 uploads a month"
+   ],
+   [
+    "AI summaries",
+    "Yes, on every plan",
+    "“AI powered notes” on Solo, Pro and Enterprise"
+   ],
+   [
+    "Recruiting participants",
+    "You send the test link to your own testers",
+    "Panel management is on Enterprise only"
+   ],
+   [
+    "Puts a prototype online",
+    "Yes. Figma, Claude artifacts, ChatGPT canvases, Lovable, Bolt, v0 and HTML",
+    "Not stated"
+   ],
+   [
+    "Running tests",
+    "A test link you send",
+    "Not stated"
+   ]
+  ],
+  "notes": [
+   "Read from Looppanel’s own pricing page on 1 Dec 2026. “Not stated” means the page didn’t say, not that Looppanel can’t do it. Prices change, so check Looppanel’s pricing page. The page showed 25% Black Friday prices until 30 Nov, so the list prices are used here. It also lists unlimited transcription hours in one comparison table, so its limits are inconsistent."
+  ],
+  "sources": [
+   [
+    "Looppanel pricing",
+    "https://www.looppanel.com/pricing"
+   ]
+  ],
+  "faq": [
+   [
+    "Does Looppanel run user tests?",
+    "Its pricing page doesn’t say it runs tests. It lists transcription, AI notes and analysis, and panel management on Enterprise. Aero puts a prototype online and records people testing it."
+   ],
+   [
+    "Is transcription limited on Looppanel?",
+    "On Solo and Pro it is capped by hours and uploads each month. Its page also shows an unlimited row in one table, so check the current plan details."
+   ],
+   [
+    "Does Aero limit transcription hours?",
+    "Aero gives a transcript and summary of each session on every plan. Plans are limited by test sessions: 3 on Free, 5 on Basic, 10 on Solo and 20 on Pro."
+   ]
+  ]
  }
 ]
