@@ -1,6 +1,6 @@
 ---
 brand-sync: figmaApp docs/brand is the source. Copy this file unchanged to aero-landing-page/docs/brand/.
-version: 2026-12-01.1
+version: 2026-12-01.2
 ---
 
 # Can Aero user-test mobile apps? (research, 1 Dec 2026, task 453)
@@ -96,29 +96,70 @@ I searched for a Zernio-style option: connect once, and it just works. I did not
 - PostHog has mobile replay for Android, iOS, React Native and Flutter, with screen recordings, network requests, logs and touches ([PostHog docs](https://posthog.com/docs/session-replay/mobile)). UXCam captures screen snapshots and touch events ([UXCam docs](https://developer.uxcam.com/docs/how-session-recording-works)).
 - These watch real users of a shipped app. They do not run a task-based, think-aloud test, and the designer has to add code to their app. **Effort for Aero:** small (a guide page), but the data would live in the other tool and it does not fit "paste a link, send it, review".
 
+### 3b. Follow-up: could Aero ship its own tester app? (added 1 Dec, evening)
+
+Duane asked for a clearer answer on the first idea: an Aero app on the tester's phone that records the screen and voice, against adding code to the designer's app.
+
+**Short answer: yes, it is possible, and it is what Maze, Lookback, UserTesting and UXtweak do.** It is two native apps (iOS and Android) plus the upload and review side Aero already has. It is not a connected API.
+
+**How it works on iOS**
+- Recording another app's screen goes through ReplayKit and a Broadcast Upload Extension, a separate process. In-app capture only sees your own app ([Fora Soft](https://www.forasoft.com/blog/article/how-to-implement-screen-sharing-in-ios-1193)). ReplayKit cannot record just one view or app ([Apple forums, DTS reply](https://developer.apple.com/forums/thread/842905)).
+- The tester must start it themselves from the system broadcast picker, with a consent prompt each time ([Apple Platform Security](https://support.apple.com/guide/security/seca5fc039dd/web)). Apple's forums say there is no way to start it in the background ([thread](https://developer.apple.com/forums/thread/839450)). Maze and UserTesting both ask the tester to pick their app in that list and press Start Broadcast ([Maze help](https://help.maze.co/hc/en-us/articles/37592125330707), [UserTesting help](https://support.usertesting.com/hc/en-us/articles/4405237024531-How-do-I-use-the-UserTesting-App-for-iOS)).
+- The extension has a hard 50 MB memory limit. Teams downscale to about 720p and use the hardware H.264 encoder ([Fora Soft](https://www.forasoft.com/blog/article/how-to-implement-screen-sharing-in-ios-1193), [Twilio](https://github.com/twilio/video-quickstart-ios/blob/master/ReplayKitExample)). Vendors publish lighter building blocks for this ([AWS IVS](https://aws.github.io/amazon-ivs-broadcast-docs/1.7.1/ios/Classes/IVSReplayKitBroadcastSession.html)).
+- Touches are not in a system screen recording on iPhone and iPad ([Apple Community](https://discussions.apple.com/thread/256040221)). So on iOS expect screen and voice, no taps.
+
+**How it works on Android**
+- The MediaProjection API captures the screen. The OS asks for consent, and the token is one use ([Android docs](https://developer.android.com/media/platform/av-capture)). From Android 14 the tester can share a single app instead of the whole screen ([Android docs](https://developer.android.com/media/grow/media-projection?hl=en)).
+- The app needs a foreground service of the media projection type, declared in Play Console with a description of what it does ([Google Play help](https://support.google.com/googleplay/android-developer/answer/13392821)).
+- Taps: UserTesting asks testers to switch on "Show taps" in Developer options so taps appear in the video ([UserTesting help](https://support.usertesting.com/hc/en-us/articles/4405196389011-How-to-show-taps-on-your-Android-device-during-an-App-test)). Its Android app also asks for a permission so it can draw gestures on screen ([UserTesting help](https://support.usertesting.com/hc/en-us/articles/4405202074771-What-permissions-do-I-need-to-allow-on-Android)).
+- I did not research Android's accessibility service rules, which is the other way to see taps. Check Google Play policy before relying on it.
+
+**What the tester goes through (all of them):** install the tester app, allow the microphone, allow screen recording each session, open the app under test (a TestFlight, store or APK link given in the task), then come back. Maze redirects desktop visitors to a QR code ([Maze help](https://help.maze.co/articles/4392491970-testing-on-the-maze-participate-mobile-app)). Maze says its app updates go through store review that takes days ([Maze help](https://help.maze.co/articles/9806022301-understanding-mobile-app-testing-limitations)). Aero's "testers install nothing" promise would not hold for app tests.
+
+**What Aero would build:** an Android app and an iOS app (with the extension) that open from a test link, record screen and voice, and upload to the storage and transcript path that already exists; a link and QR flow; an "App test" task that holds the build link. Effort: large. The first proof (record screen and voice to a file and upload it on one platform) is medium.
+
+**Own tester app against code inside the designer's app**
+
+| | Aero tester app | SDK in the designer's app |
+|---|---|---|
+| Designer adds code | No | Yes, and ships a build |
+| Tester installs | Aero app, plus the app under test | The designer's build only |
+| Task-based, think-aloud test | Yes | No, it watches real use |
+| Taps | Android yes (Show taps), iOS no | Yes, with coordinates ([UXCam docs](https://developer.uxcam.com/docs/how-session-recording-works)) |
+| Fits "paste a link, send it" | Closer | No |
+
+**Cheaper than Appetize, if streaming is still wanted**
+- Appetize's own pricing page lists 30 minutes a month and 3-minute sessions on the free plan, then 500 minutes and $0.06 a minute after that on paid plans, with "Embed your apps" as a plan feature ([Appetize pricing](https://appetize.io/pricing)). One review puts white-label embedding on Premium and above ([Tech Insider](https://tech-insider.org/appetize-io-vs-genymotion-cloud-vs-browserstack-2026/)). The plan columns did not load clearly, so confirm which plan includes embedding.
+- tapflow is open source and self-hosted: iOS simulators and Android emulators in a browser, with a REST API, but the agent must run on a Mac ([README](https://raw.githubusercontent.com/jo-duchan/tapflow/main/README.md)). NativeBridge claims $19 a month in its own promotional post, so treat that as unverified ([DEV Community](https://dev.to/pratiksha_patil_2422d808e/the-cheapest-way-to-embed-your-native-app-in-the-browser-for-testing-1g24)). Genymotion Cloud and BrowserStack App Live are aimed at developers and do not offer white-label embedding ([Tech Insider](https://tech-insider.org/appetize-io-vs-genymotion-cloud-vs-browserstack-2026/)).
+- All of these are simulators or emulators, not the tester's own phone, and need a build uploaded.
+- I found no service that records a tester's real phone and hands the recording back through an API Aero could call.
+
 ## 4. Our own analytics
 
 Building our own event tracking would help phone web sessions in one useful way: on a phone the data worth having is taps, swipes, scroll depth, window size, rotation and the accessibility flags above, not mouse movement, which only exists on desktop. rrweb, the library most session replay tools use, records touch events as well as mouse events, although PostHog found its touch handling needed fixes for mobile ([rrweb guide](https://www.github.com/rrweb-io/rrweb/blob/master/guide.md), [PostHog](https://posthog.com/blog/mobile-session-replay)). It would only cover pages Aero serves (HTML sites through the overlay script), not Figma embeds (clicks only, through Figma's Embed API) and not native apps, and the first slice of it is the cursor and click track already in the backlog (`research/cursor-recording.md`, option 1), saved as one file per session. Until cursor tracking ships, no replay, mockup or video shows a moving cursor or tap marks, and the same rule would apply to touch.
 
 ## Recommendation
 
-1. **Do not build native app testing now.** The real routes need a tester app (large) or a paid third party.
+1. **Native app testing is possible; the real route is an Aero tester app (see 3b).** It is two native apps and a large piece of work, so decide it on purpose. Streaming (Appetize or a cheaper copy) is the only no-install route and covers simulators only.
 2. **Smallest useful first step:** add dark mode, reduce motion, contrast and an estimated text size to session metadata and show them on the session page. Small, helps every phone session, and nothing to buy.
-3. **One cheap experiment:** try Appetize with one real app, from a computer, using a published HTML page with the iframe. It tells us whether the idea is worth building. It needs Duane to open an Appetize trial, and to check the embed pricing first.
-4. **Keep phone Figma tests as they are** (voice only). The UX review saw the live Share tab saying testers can open a test "on any device" while the repo says phones record voice only, so check the live wording.
-5. **Order the bigger work:** cursor and click track, then touch, then decide on phone HTML tests.
-6. **Website:** do not claim mobile app testing anywhere.
+3. **First proof for a tester app:** a spike that records screen and voice on one platform and uploads to the existing storage path. Android first is my view, since direct installs and taps are easier there. It shows whether the experience is good enough before committing to both apps.
+4. **One cheap experiment:** try Appetize with one real app, from a computer, using a published HTML page with the iframe. It tells us whether the idea is worth building. It needs Duane to open an Appetize trial, and to check the embed pricing first.
+5. **Keep phone Figma tests as they are** (voice only). The UX review saw the live Share tab saying testers can open a test "on any device" while the repo says phones record voice only, so check the live wording.
+6. **Order the bigger work:** cursor and click track, then touch, then decide on phone HTML tests.
+7. **Website:** do not claim mobile app testing anywhere.
 
 ## What Duane needs to decide
 
 1. Is phone testing of sites wanted? (The open backlog item. My view: after the click track.)
 2. Add the accessibility flags, and should designers see them?
 3. Run the Appetize trial? (Needs his account, and a check of embed pricing.)
-4. Is native app testing a goal at all, or is Aero staying with prototypes and sites?
+4. Is native app testing a goal? If yes: build an Aero tester app (large), or stay with streaming for simulators (cheaper to try, not real phones)?
 
 ## Sources
 
-- Appetize: [docs](https://docs.appetize.io), [embedding](https://docs.appetize.io/platform/embedding-apps), [JavaScript SDK](https://docs.appetize.io/javascript-sdk)
+- OS recording: [Fora Soft on ReplayKit](https://www.forasoft.com/blog/article/how-to-implement-screen-sharing-in-ios-1193), [Apple Platform Security](https://support.apple.com/guide/security/seca5fc039dd/web), [Android MediaProjection](https://developer.android.com/media/grow/media-projection?hl=en), [Google Play foreground service rules](https://support.google.com/googleplay/android-developer/answer/13392821)
+- Tester apps: [UserTesting Android taps](https://support.usertesting.com/hc/en-us/articles/4405196389011-How-to-show-taps-on-your-Android-device-during-an-App-test), [Maze Participate](https://help.maze.co/hc/en-us/articles/37592125330707)
+- Appetize and alternatives: [pricing](https://appetize.io/pricing), [tapflow](https://raw.githubusercontent.com/jo-duchan/tapflow/main/README.md), [docs](https://docs.appetize.io), [embedding](https://docs.appetize.io/platform/embedding-apps), [JavaScript SDK](https://docs.appetize.io/javascript-sdk)
 - Maze: [mobile testing](https://help.maze.co/articles/2133745485-mobile-testing-with-maze), [features](https://maze.co/features/mobile-testing/)
 - Lookback: [how to test apps](https://help.lookback.io/en/articles/3851086-how-to-test-apps-with-lookback), [iOS SDK](https://cocoapods.org/pods/LookbackSafe)
 - UserTesting: [mobile testing](https://www.usertesting.com/solutions/use-cases/mobile-testing), [iOS install help](https://support.usertesting.com/hc/articles/4405237675539)
