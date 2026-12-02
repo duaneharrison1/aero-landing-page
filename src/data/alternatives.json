@@ -1435,5 +1435,181 @@
     "Free, then $3, $6 and $19 a month, with a 7-day free trial on paid plans."
    ]
   ]
+ },
+ {
+  "slug": "loop11",
+  "name": "Loop11",
+  "metaTitle": "Loop11 alternative for testing a prototype | Aero",
+  "description": "Loop11 starts at $199 a month for 3 projects. Aero starts free and puts any prototype online, then records people testing it.",
+  "h1": "A Loop11 alternative for testing a prototype",
+  "answer": "Loop11 is a paid usability testing platform, from $199 a month. Aero puts the prototype you already have online at its own address, you send one test link, and you get a recording, transcript and summary of each session, from $0.",
+  "facts": [
+   "Free plan, no card",
+   "Works with Figma, Claude, Lovable, Bolt, v0 and HTML",
+   "Recordings and transcripts on every plan"
+  ],
+  "chooseThem": [
+   "You need heatmaps and clickstreams, which Loop11 lists on Pro.",
+   "You want up to 100 participants in a project, or moderated sessions of up to 2 hours.",
+   "You need single sign-on or report segments, which Loop11 lists on Enterprise."
+  ],
+  "chooseAero": [
+   "You want a free plan, or prices from $3 a month, not $199.",
+   "Your prototype came from Claude, ChatGPT, Lovable, Bolt, v0 or HTML, not only a design tool.",
+   "You want a recording, transcript and summary of every session without checking which plan has them."
+  ],
+  "rows": [
+   [
+    "Price",
+    "Free, then $3, $6 or $19 a month",
+    "$199 a month on Rapid Insights ($179 billed annually), $399 on Pro ($358 annually), Enterprise by quote"
+   ],
+   [
+    "Free plan",
+    "Yes. Sites stay live for 7 days",
+    "Not stated. A 14-day free trial with 3 user studies, no card"
+   ],
+   [
+    "Who the testers are",
+    "You send the test link to your own testers",
+    "Bring your own. Loop11 can recruit at extra cost"
+   ],
+   [
+    "Limits",
+    "3, 5, 10 or 20 test sessions by plan",
+    "Rapid Insights: 3 projects a month, 10 participants each. Pro: 10 projects, 100 participants each"
+   ],
+   [
+    "Prototype sources",
+    "Figma, Claude artifacts, ChatGPT canvases, Lovable, Bolt, v0 and HTML",
+    "Prototype testing isn’t stated on the pricing page"
+   ],
+   [
+    "Recordings",
+    "Yes, on every plan",
+    "Listed as a feature. Which plans have it isn’t stated"
+   ],
+   [
+    "Transcripts and summaries",
+    "Yes, on every plan",
+    "“AI Transcriptions & Summaries” is listed. Which plans have it isn’t stated"
+   ],
+   [
+    "Heatmaps and clickstreams",
+    "Not stated",
+    "Pro and above"
+   ]
+  ],
+  "notes": [
+   "Read from Loop11’s own pricing page on 1 Dec 2026. “Not stated” means the page didn’t say, not that Loop11 can’t do it. Prices change, so check Loop11’s pricing page."
+  ],
+  "sources": [
+   [
+    "Loop11 pricing",
+    "https://www.loop11.com/pricing/"
+   ]
+  ],
+  "faq": [
+   [
+    "Is Aero cheaper than Loop11?",
+    "On the published prices, yes. Aero has a free plan and paid plans at $3, $6 and $19 a month. Loop11 lists $199 a month for Rapid Insights and $399 for Pro on monthly billing. They are different tools, so compare what you need from the table."
+   ],
+   [
+    "Does Loop11 have a free plan?",
+    "Its pricing page doesn’t state one. It lists a 14-day free trial with 3 user studies and no card."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. You send the test link to your own testers. Loop11 also says participants are bring-your-own, with recruitment available at extra cost."
+   ]
+  ]
+ },
+ {
+  "slug": "userfeel",
+  "name": "Userfeel",
+  "metaTitle": "Userfeel alternative for testing a prototype | Aero",
+  "description": "Userfeel sells testing credits from $3,000 a year. Aero starts free, from $3 a month, and records people testing a prototype.",
+  "h1": "A Userfeel alternative for testing a prototype",
+  "answer": "Userfeel sells yearly plans of testing credits, with a free tier of 3 credits a month. Aero is simpler: it puts your prototype online, you send one test link, and each session comes back with a recording, transcript and summary, from $0 or $3 a month.",
+  "facts": [
+   "Free plan, no card",
+   "Monthly plans from $3, no yearly commitment",
+   "Recordings and transcripts on every plan"
+  ],
+  "chooseThem": [
+   "You want to recruit testers from Userfeel’s panel, paid for in credits.",
+   "You want card sorts, tree tests or surveys as well as usability tests.",
+   "You want a yearly credit allowance for a team, with AI analysis on its Team and Enterprise plans."
+  ],
+  "chooseAero": [
+   "You want to pay monthly, from $3, not $3,000 a year.",
+   "Your prototype came from Claude, ChatGPT, Lovable, Bolt, v0, Figma or HTML and you want it online fast.",
+   "You have your own testers and want a recording, transcript and summary of each session on every plan."
+  ],
+  "rows": [
+   [
+    "Price",
+    "Free, then $3, $6 or $19 a month",
+    "Free, then $3,000, $5,500 or $15,000 a year in credits"
+   ],
+   [
+    "Free plan",
+    "Yes. Sites stay live for 7 days",
+    "Yes. 3 credits a month, unmoderated tests, your own testers"
+   ],
+   [
+    "Billing",
+    "Monthly, cancel any time",
+    "Annual plans. Credits stay valid for a year"
+   ],
+   [
+    "Who the testers are",
+    "You send the test link to your own testers",
+    "Userfeel’s panel (1 credit for one 20-minute unmoderated session) or your own participants"
+   ],
+   [
+    "Transcripts",
+    "Yes, on every plan",
+    "Yes, on every plan including Free"
+   ],
+   [
+    "AI summary and analysis",
+    "Summary of each session, on every plan",
+    "Summary, sentiment and recommendations on Team and Enterprise only"
+   ],
+   [
+    "Card sorts and tree tests",
+    "Not stated",
+    "Yes. 10 credits per 20 responses"
+   ],
+   [
+    "Prototype sources",
+    "Figma, Claude artifacts, ChatGPT canvases, Lovable, Bolt, v0 and HTML",
+    "Prototype testing isn’t stated on the pricing page"
+   ]
+  ],
+  "notes": [
+   "Read from Userfeel’s own pricing page on 1 Dec 2026. “Not stated” means the page didn’t say, not that Userfeel can’t do it. Prices change, so check Userfeel’s pricing page. Userfeel’s page doesn’t state a currency; the amounts are shown as dollars."
+  ],
+  "sources": [
+   [
+    "Userfeel pricing",
+    "https://www.userfeel.com/pricing"
+   ]
+  ],
+  "faq": [
+   [
+    "Does Userfeel include transcripts?",
+    "Yes. Its pricing page says transcription is included on all plans, including the free one. Aero also includes transcripts and summaries on every plan."
+   ],
+   [
+    "Is there a monthly plan?",
+    "Userfeel lists annual plans. Aero is monthly: $3, $6 or $19, with a 7-day free trial on paid plans."
+   ],
+   [
+    "Can I recruit testers through Aero?",
+    "No. You send the test link to your own testers. Userfeel can recruit from its panel, paid for in credits."
+   ]
+  ]
  }
 ]
