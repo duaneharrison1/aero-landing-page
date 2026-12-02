@@ -195,3 +195,7 @@ as a remap (`RMAP`) onto the classic clock, so both stay in one file.
 
 - `scripts/normalise-links.mjs` runs after the build and moves every internal link to the trailing-slash address of its page (the one in the sitemap and canonical tag). Search Console was listing the no-slash twins as duplicates because nearly every link used them. Write links either way in source; the build fixes them.
 - `public/robots.txt` stops crawling of `/login`, `/signup` and `/new`. The `?from=` tracking links point at those screens, and Search Console reported redirect errors for them. These are app screens, not pages to index.
+
+## Build checks (1 Dec 2026)
+
+`npm run build` runs, in order: the build, `normalise-links.mjs`, `check-seo.mjs` (title, description, canonical, h1, JSON-LD) and `check-structure.mjs` (broken internal links, links without a trailing slash, orphan pages, sitemap matches the built pages). Vercel runs the build on every pull request, so the checks run there at no extra cost. No GitHub Actions are used.
