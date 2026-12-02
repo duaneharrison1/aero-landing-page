@@ -190,3 +190,8 @@ rasterised from the SVG at its own size, never scaled up. `src/layouts/SiteLayou
 'classic'); `/?hero=classic` or `/?hero=new` overrides it for a single visit. Classic is the round 9 loop, unchanged. New
 (round 4) has no WhatsApp scenes and no cursor in the owner's window, and gives Publish and Review more time. It is written
 as a remap (`RMAP`) onto the classic clock, so both stay in one file.
+
+## Internal links and robots.txt (1 Dec 2026)
+
+- `scripts/normalise-links.mjs` runs after the build and moves every internal link to the trailing-slash address of its page (the one in the sitemap and canonical tag). Search Console was listing the no-slash twins as duplicates because nearly every link used them. Write links either way in source; the build fixes them.
+- `public/robots.txt` stops crawling of `/login`, `/signup` and `/new`. The `?from=` tracking links point at those screens, and Search Console reported redirect errors for them. These are app screens, not pages to index.

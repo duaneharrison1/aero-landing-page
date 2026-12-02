@@ -1,5 +1,8 @@
-# Aero marketing site. Everything on aeroapp.ai may be crawled.
+# Aero marketing site. Pages may be crawled; the app's sign-in and creation screens are not pages to index.
 User-agent: *
 Allow: /
+Disallow: /login
+Disallow: /signup
+Disallow: /new
 
 Sitemap: https://aeroapp.ai/sitemap-index.xml
