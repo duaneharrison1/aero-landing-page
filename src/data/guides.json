@@ -1636,5 +1636,220 @@
   ],
   "next": null,
   "cta": "Run a test"
+ },
+ {
+  "slug": "user-test-a-startup-prototype",
+  "group": "test",
+  "title": "User test a startup prototype before you build more",
+  "metaTitle": "Usability testing for startups, with one link · Aero",
+  "description": "Test your startup’s prototype with real customers. Add a Figma link or a site, write a few tasks, send one link, and get recordings and summaries back.",
+  "answer": "To test a startup prototype, put it in Aero as a Figma link or a site, add two or three tasks, and send the test link to people who fit your customer. You get recordings, transcripts and summaries to see what to fix first.",
+  "facts": [
+   "Free plan works",
+   "No account for testers"
+  ],
+  "needs": [
+   "A prototype: a Figma link, an AI-built site or an HTML site",
+   "An Aero account (free)",
+   "A few people who fit your customer"
+  ],
+  "steps": [
+   {
+    "name": "Pick one flow to test",
+    "text": "Choose the flow that matters most right now, like signing up or finding the price. Test that one first."
+   },
+   {
+    "name": "Put it in Aero",
+    "text": "Start a new test and pick From Figma, or choose a site you published. Aero checks that a Figma link is shared so anyone can open it."
+   },
+   {
+    "name": "Add two or three tasks (optional)",
+    "text": "Write each task as something a customer would try, like “Find the price of the Pro plan”. With no tasks, testers explore freely."
+   },
+   {
+    "name": "Send the test link to your customers",
+    "text": "Copy the test link and send it to people who fit your customer, not only friends. Testers need no account."
+   },
+   {
+    "name": "Find what to fix first",
+    "text": "Read each summary, then open the insights across sessions once two are analysed to see what came up most."
+   }
+  ],
+  "alt": {
+   "h": "Nothing built yet?",
+   "p": "Test a Figma prototype of the one flow first. It is quicker to change than a built product."
+  },
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Can I test an AI-built prototype?",
+    "Yes. Publish it as a site or an HTML zip and start a test from that site. A site test needs a computer, because Aero records the tab."
+   ]
+  ],
+  "related": [
+   "user-test-a-figma-prototype",
+   "write-user-test-tasks",
+   "find-what-to-fix-first"
+  ],
+  "next": null,
+  "cta": "Test your prototype"
+ },
+ {
+  "slug": "user-test-a-student-project",
+  "group": "test",
+  "title": "User test a design student project",
+  "metaTitle": "User test a student design project for free · Aero",
+  "description": "Add real user testing to a case study. Test a Figma prototype on the free plan and keep the recordings, transcripts and summaries as your evidence.",
+  "answer": "To user test a student project, paste your Figma prototype link into a new test in Aero, add a few tasks and send the link to classmates or friends. The free plan includes 3 test sessions, with recordings, transcripts and summaries.",
+  "facts": [
+   "Free plan works",
+   "No account for testers"
+  ],
+  "needs": [
+   "A Figma prototype shared so anyone with the link can view it",
+   "An Aero account (free)",
+   "Three or more people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Share the prototype in Figma",
+    "text": "Click Share, choose Anyone and View. Aero checks this when you paste the link."
+   },
+   {
+    "name": "Start a new test from Figma",
+    "text": "In Aero, go to Tests, start a new test and pick From Figma. Paste your prototype link and press Create test."
+   },
+   {
+    "name": "Write tasks that match your case study",
+    "text": "Add a few tasks tied to the problem you set out to solve, like “Book a table for Friday”. Tasks are optional."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Copy the test link and send it to classmates, friends or people in your target group. They need no account."
+   },
+   {
+    "name": "Write up what you found",
+    "text": "Use the summaries and the moments where people got stuck to explain what you changed and why."
+   }
+  ],
+  "alt": null,
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Can I show a recording in my portfolio?",
+    "Ask the tester first. A recording has their voice in it. Quoting what they found in your own words needs no recording."
+   ]
+  ],
+  "related": [
+   "user-test-a-figma-prototype",
+   "write-user-test-tasks",
+   "watch-a-user-test-recording"
+  ],
+  "next": null,
+  "cta": "Test your prototype"
+ },
+ {
+  "slug": "free-user-testing-for-prototypes",
+  "group": "test",
+  "title": "Free user testing for a prototype",
+  "metaTitle": "Free user testing for prototypes: what you get · Aero",
+  "description": "What the free Aero plan includes for user testing: recordings, transcripts, summaries and 3 test sessions, with no account needed for your testers.",
+  "answer": "Aero’s free plan includes 3 test sessions, each with a recording, a transcript and a summary. Your testers need no account. Paid plans raise the session count and add features for your sites.",
+  "facts": [
+   "Free plan works",
+   "No account for testers"
+  ],
+  "needs": [
+   "A prototype: a Figma link, an AI-built site or an HTML site",
+   "An Aero account (free)"
+  ],
+  "steps": [
+   {
+    "name": "Sign up for the free plan",
+    "text": "Create an Aero account. The free plan is $0 and needs no card."
+   },
+   {
+    "name": "Start a test",
+    "text": "Go to Tests, start a new test and pick From Figma, or choose a site you published."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Copy the test link and send it. Testers open it, allow their microphone and the tab, and start."
+   },
+   {
+    "name": "Review the sessions",
+    "text": "Each session gets a recording, a transcript and a summary. Free includes all three."
+   },
+   {
+    "name": "Upgrade only if you need more",
+    "text": "When your 3 sessions are used, Basic has 5, Solo 10 and Pro 20. Paid plans start with a 7-day free trial."
+   }
+  ],
+  "alt": null,
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "What does the free plan include for testing?",
+    "Recordings, 3 test sessions, and a transcript and summary of each session."
+   ],
+   [
+    "Do testers need an account?",
+    "No. They open the test link, allow their microphone and the tab, and start."
+   ],
+   [
+    "Is the session count monthly?",
+    "No. Sessions are a total on your plan, not a monthly allowance."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers."
+   ]
+  ],
+  "related": [
+   "user-test-a-figma-prototype",
+   "send-a-user-test-link",
+   "write-user-test-tasks"
+  ],
+  "next": null,
+  "cta": "Start testing free"
  }
 ]
