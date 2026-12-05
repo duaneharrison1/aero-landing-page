@@ -23,7 +23,7 @@ const list = (pick: (g: (typeof GUIDES)[number]) => boolean) => GUIDES.filter(pi
 export const GET: APIRoute = () => {
   const body = `# Aero
 
-> Aero puts a prototype online at its own address, gives you one link to send to testers, and brings back recordings, transcripts and a list of what to fix first. Testers need no account or software. It works with Claude artifacts, ChatGPT canvases, Figma prototypes, Lovable, Bolt and v0 apps, and plain HTML.
+> Aero puts a prototype online at its own address, gives you one link to send to testers, and brings back recordings, transcripts and a list of what to fix first. Testers need no account or software. Aero at aeroapp.ai is not the Aero flight bag app at aeroapp.info. It works with Claude artifacts, ChatGPT canvases, Figma prototypes, Lovable, Bolt and v0 apps, and plain HTML.
 
 ## What is Aero for?
 
