@@ -927,7 +927,8 @@
   "related": [
    "review-a-session-on-a-timeline",
    "get-a-transcript-of-a-user-test",
-   "write-user-test-tasks"
+   "write-user-test-tasks",
+   "how-user-test-findings-are-made"
   ],
   "next": null,
   "cta": "Find your first fix"
@@ -1002,7 +1003,8 @@
   "related": [
    "watch-a-user-test-recording",
    "get-a-transcript-of-a-user-test",
-   "find-what-to-fix-first"
+   "find-what-to-fix-first",
+   "how-user-test-findings-are-made"
   ],
   "next": null,
   "cta": "Review your first session",
@@ -2188,5 +2190,87 @@
    "slug": "watch-a-user-test-recording"
   },
   "cta": "Test your v0 app"
+ },
+ {
+  "slug": "how-user-test-findings-are-made",
+  "group": "review",
+  "title": "How Aero makes findings from a user test",
+  "metaTitle": "How user test findings are made from a recording · Aero",
+  "description": "Aero records the tester, writes a timed transcript, picks out issues, confusion, requests and what worked, then ranks fixes across sessions.",
+  "answer": "Aero records the tester’s voice and the tab they share, turns the speech into a transcript with a time on every word, and a language model reads the words and picks out moments where someone got stuck, got confused, asked for something or was pleased. Across sessions it groups the same moments and ranks them.",
+  "facts": [
+   "Every finding links to a quote",
+   "Insights start at 2 sessions",
+   "Words only, not the screen"
+  ],
+  "needs": [
+   "A finished session",
+   "Two or more analysed sessions, for the ranked list"
+  ],
+  "steps": [
+   {
+    "name": "The session is recorded",
+    "text": "One test link records the tester’s voice, the browser tab they chose to share, and when each task started and ended."
+   },
+   {
+    "name": "Speech becomes a timed transcript",
+    "text": "The transcript arrives about a minute after a short session, with a time on every word."
+   },
+   {
+    "name": "Moments are picked out",
+    "text": "A language model reads the transcript only, not the screen, and is told to quote the tester exactly. It picks out four kinds of moment: issues, confusion, requests and what works well. Issues also get a severity: Critical, Major or Minor."
+   },
+   {
+    "name": "Each quote is placed on the timeline",
+    "text": "Aero looks for each quote in the timed transcript to find when it was said. Fillers such as “um” and punctuation are ignored, and most of the quote has to match. A quote it can’t find stays in the summary and off the timeline, because a guess could send you to the wrong place."
+   },
+   {
+    "name": "Sessions are combined",
+    "text": "Once two sessions are analysed, Insights groups the same moments across them and ranks up to 5 fixes, by severity first and then by how many sessions hit them. New sessions join in about a minute. The newest 40 sessions are read."
+   },
+   {
+    "name": "Check a finding yourself",
+    "text": "Findings tell you where to look. Open the quote, watch the moment, and change a label or mark it Not a finding if you disagree."
+   }
+  ],
+  "gets": [
+   "Issues, confusion, requests and what worked, each with the tester’s words",
+   "A time on each finding, so you can play the moment",
+   "A ranked list of what to fix first, once two sessions are analysed"
+  ],
+  "faq": [
+   [
+    "Does Aero watch the screen?",
+    "No. The model reads the transcript only. Someone who struggles in silence shows as a quiet stretch on the timeline and gets no finding."
+   ],
+   [
+    "Can the severity be wrong?",
+    "It is a judgement from the words alone, so read the quote beside it. You can change a finding’s kind or severity, or mark it Not a finding."
+   ],
+   [
+    "Are the counts exact?",
+    "The numbers beside a fix or theme, such as “2 of 3 testers”, come from the model, so check them against the quotes."
+   ],
+   [
+    "Why is a finding missing from the timeline?",
+    "Aero couldn’t find its quote in the transcript. The moment still appears in the summary."
+   ],
+   [
+    "Does it separate speakers?",
+    "No. Anything the microphone picks up goes into the same transcript."
+   ],
+   [
+    "How many sessions does Insights need?",
+    "Two analysed sessions. Before that, the tab tells you what it is waiting for."
+   ]
+  ],
+  "related": [
+   "review-a-session-on-a-timeline",
+   "find-what-to-fix-first",
+   "get-a-transcript-of-a-user-test",
+   "watch-a-user-test-recording"
+  ],
+  "next": null,
+  "cta": "Review your first session"
  }
 ]
