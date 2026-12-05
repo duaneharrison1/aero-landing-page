@@ -74,7 +74,8 @@
    "publish-a-claude-artifact",
    "update-a-published-site",
    "publish-an-html-site-or-zip",
-   "user-test-an-html-site"
+   "user-test-an-html-site",
+   "user-test-a-chatgpt-canvas"
   ],
   "next": {
    "slug": "user-test-an-html-site"
@@ -155,7 +156,8 @@
    "publish-a-bolt-app",
    "publish-a-v0-app",
    "publish-an-html-site-or-zip",
-   "update-a-published-site"
+   "update-a-published-site",
+   "user-test-a-lovable-app"
   ],
   "next": {
    "slug": "user-test-an-html-site"
@@ -236,7 +238,8 @@
    "publish-a-lovable-app",
    "publish-a-v0-app",
    "publish-an-html-site-or-zip",
-   "update-a-published-site"
+   "update-a-published-site",
+   "user-test-a-bolt-app"
   ],
   "next": {
    "slug": "user-test-an-html-site"
@@ -317,7 +320,8 @@
    "publish-a-lovable-app",
    "publish-a-bolt-app",
    "publish-an-html-site-or-zip",
-   "update-a-published-site"
+   "update-a-published-site",
+   "user-test-a-v0-app"
   ],
   "next": {
    "slug": "user-test-an-html-site"
@@ -1851,5 +1855,338 @@
   ],
   "next": null,
   "cta": "Start testing free"
+ },
+ {
+  "slug": "user-test-a-chatgpt-canvas",
+  "group": "test",
+  "title": "User test a ChatGPT canvas",
+  "metaTitle": "User test a ChatGPT canvas with real people · Aero",
+  "description": "Set up a recorded test on a ChatGPT canvas from the same chat. ChatGPT publishes it, asks for tasks and replies with the live and test links.",
+  "answer": "To user test a ChatGPT canvas, copy a prompt from Aero into the ChatGPT chat where you built it. ChatGPT publishes it, asks you for a few tasks, and replies with the live address and a test link.",
+  "facts": [
+   "Free plan works",
+   "Nothing to install"
+  ],
+  "needs": [
+   "The ChatGPT chat where you built the canvas",
+   "An Aero account (free)",
+   "A few people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Start a new test from a prompt",
+    "text": "In Aero, go to Tests, start a new test, and pick From Claude or ChatGPT."
+   },
+   {
+    "name": "Copy the prompt",
+    "text": "Press Copy prompt. Copying it adds your personal publish key, so keep the prompt to yourself, like a password."
+   },
+   {
+    "name": "Paste it into your ChatGPT chat",
+    "text": "ChatGPT asks you for 1 to 5 short tasks for testers, publishes the canvas, and sets up the test."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Claude replies with the live address and the test link. Send the test link to your testers. They open it on a computer."
+   },
+   {
+    "name": "Review the sessions",
+    "text": "Each session shows up in Sessions when the tester finishes. The transcript and summary follow: about a minute for a short session, longer for a long one."
+   }
+  ],
+  "alt": {
+   "h": "Already published the artifact?",
+   "p": "On the site’s page, press Test this site, or start a new test and pick One of your sites. A test keeps a copy of the site as it was, so updating the site later doesn’t change it."
+  },
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Do testers need an account?",
+    "No. They open the test link, allow their microphone and the tab, and start."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Does it work with Claude?",
+    "The same prompt works in the Claude chat where you built it."
+   ]
+  ],
+  "related": [
+   "publish-a-chatgpt-canvas",
+   "user-test-a-claude-artifact",
+   "user-test-an-html-site"
+  ],
+  "next": null,
+  "cta": "Test your canvas"
+ },
+ {
+  "slug": "user-test-a-lovable-app",
+  "group": "test",
+  "title": "User test a Lovable app",
+  "metaTitle": "User test a Lovable app with real people · Aero",
+  "description": "Publish your Lovable app on Aero, send one test link, and get each tester’s recording, transcript and summary. Free plan works.",
+  "answer": "To user test a Lovable app, publish its built files on Aero, then start a test on the site and send the test link. Each tester’s browser tab and voice are recorded, with a transcript and summary. There is no Lovable integration.",
+  "facts": [
+   "Free plan works",
+   "No integration needed"
+  ],
+  "needs": [
+   "A Lovable app published on Aero (see the publish guide)",
+   "An Aero account (free)",
+   "A few people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Publish your Lovable app",
+    "text": "Export the code, build it into static files and drop the folder in Aero. The steps are in the guide to publishing a Lovable app."
+   },
+   {
+    "name": "Start a test on the site",
+    "text": "On the site’s page, press Test this site. Or go to Tests, start a new test and pick One of your sites."
+   },
+   {
+    "name": "Add tasks (optional)",
+    "text": "Add a few short tasks. With no tasks, testers explore freely and the review sums up the whole session."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Press Copy test link and send it to your testers. They open it on their own computer, allow their microphone and the tab, and talk through what they do."
+   },
+   {
+    "name": "Review the sessions",
+    "text": "Each session shows up in Sessions when the tester finishes. The transcript and summary follow: about a minute for a short session, longer for a long one."
+   }
+  ],
+  "alt": {
+   "h": "Rather let a coding agent publish it?",
+   "p": "Open the project in Claude Code, Cursor or Codex. In Aero, go to New site, From Claude or ChatGPT, copy the prompt and paste it there. The agent builds the project and sends it to Aero. Then start a test on the site."
+  },
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Do testers need an account?",
+    "No. They open the test link, allow their microphone and the tab, and start."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "Can people test on a phone?",
+    "Not a site test. Aero records the tab, which phones and tablets can’t share, so testers are asked to open the link on a computer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Is there a Lovable integration?",
+    "No. Aero doesn’t connect to Lovable. You publish the built files, then test the site."
+   ]
+  ],
+  "related": [
+   "publish-a-lovable-app",
+   "user-test-an-ai-built-prototype",
+   "write-user-test-tasks",
+   "send-a-user-test-link"
+  ],
+  "next": {
+   "slug": "watch-a-user-test-recording"
+  },
+  "cta": "Test your Lovable app"
+ },
+ {
+  "slug": "user-test-a-bolt-app",
+  "group": "test",
+  "title": "User test a Bolt app",
+  "metaTitle": "User test a Bolt app with real people · Aero",
+  "description": "Publish your Bolt app on Aero, send one test link, and get each tester’s recording, transcript and summary. Free plan works.",
+  "answer": "To user test a Bolt app, publish its built files on Aero, then start a test on the site and send the test link. Each tester’s browser tab and voice are recorded, with a transcript and summary. There is no Bolt integration.",
+  "facts": [
+   "Free plan works",
+   "No integration needed"
+  ],
+  "needs": [
+   "A Bolt app published on Aero (see the publish guide)",
+   "An Aero account (free)",
+   "A few people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Publish your Bolt app",
+    "text": "Export the code, build it into static files and drop the folder in Aero. The steps are in the guide to publishing a Bolt app."
+   },
+   {
+    "name": "Start a test on the site",
+    "text": "On the site’s page, press Test this site. Or go to Tests, start a new test and pick One of your sites."
+   },
+   {
+    "name": "Add tasks (optional)",
+    "text": "Add a few short tasks. With no tasks, testers explore freely and the review sums up the whole session."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Press Copy test link and send it to your testers. They open it on their own computer, allow their microphone and the tab, and talk through what they do."
+   },
+   {
+    "name": "Review the sessions",
+    "text": "Each session shows up in Sessions when the tester finishes. The transcript and summary follow: about a minute for a short session, longer for a long one."
+   }
+  ],
+  "alt": {
+   "h": "Rather let a coding agent publish it?",
+   "p": "Open the project in Claude Code, Cursor or Codex. In Aero, go to New site, From Claude or ChatGPT, copy the prompt and paste it there. The agent builds the project and sends it to Aero. Then start a test on the site."
+  },
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Do testers need an account?",
+    "No. They open the test link, allow their microphone and the tab, and start."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "Can people test on a phone?",
+    "Not a site test. Aero records the tab, which phones and tablets can’t share, so testers are asked to open the link on a computer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Is there a Bolt integration?",
+    "No. Aero doesn’t connect to Bolt. You publish the built files, then test the site."
+   ]
+  ],
+  "related": [
+   "publish-a-bolt-app",
+   "user-test-an-ai-built-prototype",
+   "write-user-test-tasks",
+   "send-a-user-test-link"
+  ],
+  "next": {
+   "slug": "watch-a-user-test-recording"
+  },
+  "cta": "Test your Bolt app"
+ },
+ {
+  "slug": "user-test-a-v0-app",
+  "group": "test",
+  "title": "User test a v0 app",
+  "metaTitle": "User test a v0 app with real people · Aero",
+  "description": "Publish your v0 app on Aero, send one test link, and get each tester’s recording, transcript and summary. Free plan works.",
+  "answer": "To user test a v0 app, publish its built files on Aero, then start a test on the site and send the test link. Each tester’s browser tab and voice are recorded, with a transcript and summary. There is no v0 integration.",
+  "facts": [
+   "Free plan works",
+   "No integration needed"
+  ],
+  "needs": [
+   "A v0 app published on Aero (see the publish guide)",
+   "An Aero account (free)",
+   "A few people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Publish your v0 app",
+    "text": "Export the code, build it into static files and drop the folder in Aero. The steps are in the guide to publishing a v0 app."
+   },
+   {
+    "name": "Start a test on the site",
+    "text": "On the site’s page, press Test this site. Or go to Tests, start a new test and pick One of your sites."
+   },
+   {
+    "name": "Add tasks (optional)",
+    "text": "Add a few short tasks. With no tasks, testers explore freely and the review sums up the whole session."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Press Copy test link and send it to your testers. They open it on their own computer, allow their microphone and the tab, and talk through what they do."
+   },
+   {
+    "name": "Review the sessions",
+    "text": "Each session shows up in Sessions when the tester finishes. The transcript and summary follow: about a minute for a short session, longer for a long one."
+   }
+  ],
+  "alt": {
+   "h": "Rather let a coding agent publish it?",
+   "p": "Open the project in Claude Code, Cursor or Codex. In Aero, go to New site, From Claude or ChatGPT, copy the prompt and paste it there. The agent builds the project and sends it to Aero. Then start a test on the site."
+  },
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Do testers need an account?",
+    "No. They open the test link, allow their microphone and the tab, and start."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "Can people test on a phone?",
+    "Not a site test. Aero records the tab, which phones and tablets can’t share, so testers are asked to open the link on a computer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Is there a v0 integration?",
+    "No. Aero doesn’t connect to v0. You publish the built files, then test the site."
+   ]
+  ],
+  "related": [
+   "publish-a-v0-app",
+   "user-test-an-ai-built-prototype",
+   "write-user-test-tasks",
+   "send-a-user-test-link"
+  ],
+  "next": {
+   "slug": "watch-a-user-test-recording"
+  },
+  "cta": "Test your v0 app"
  }
 ]
