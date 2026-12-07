@@ -2272,5 +2272,151 @@
   ],
   "next": null,
   "cta": "Review your first session"
+ },
+ {
+  "slug": "how-many-people-to-test-a-prototype",
+  "group": "test",
+  "title": "How many people to test a prototype with",
+  "metaTitle": "How many people to test a prototype with · Aero",
+  "description": "Five testers is a good start for a prototype. Test in small rounds, fix what you see, then test again. What each Aero plan covers.",
+  "answer": "Five people is a good start for a prototype. The Nielsen Norman Group has long advised that about five testers show most of the big problems, so test five, fix what you saw, then test again with a few new people.",
+  "facts": [
+   "Free plan has 3 sessions",
+   "Rounds of 3 to 5 work well"
+  ],
+  "needs": [
+   "A prototype that is live online",
+   "An Aero account (free)",
+   "A few people who have not seen it"
+  ],
+  "steps": [
+   {
+    "name": "Start with 3 to 5 people",
+    "text": "Most big problems show up in the first few sessions. If three people get stuck in the same place, you already know what to fix."
+   },
+   {
+    "name": "Pick people like your real users",
+    "text": "A friend who builds apps will find different problems from a customer who doesn’t. Choose people close to who the prototype is for."
+   },
+   {
+    "name": "Fix, then test again",
+    "text": "After each round, change what tripped people up and send the new version to a few new people. Two small rounds beat one big one."
+   },
+   {
+    "name": "Stop when you hear the same things",
+    "text": "When new sessions stop showing new problems, the round has done its job. Read the summaries across sessions to check."
+   },
+   {
+    "name": "Match it to your plan",
+    "text": "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   }
+  ],
+  "alt": {
+   "h": "Testing with one or two people?",
+   "p": "That still helps. One session shows you where a real person gets stuck, which a review with your team usually doesn’t. Just treat it as a hint, not a pattern."
+  },
+  "gets": [
+   "A recording of each tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed"
+  ],
+  "faq": [
+   [
+    "Is five always enough?",
+    "No. Five is a starting point for one kind of tester doing one set of tasks. If you have very different groups of users, test a few from each."
+   ],
+   [
+    "Do I need new testers for each round?",
+    "Yes, where you can. Someone who has seen the first version already knows the answers."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance."
+   ]
+  ],
+  "related": [
+   "write-user-test-tasks",
+   "send-a-user-test-link",
+   "find-what-to-fix-first"
+  ],
+  "next": null,
+  "cta": "Start your first test"
+ },
+ {
+  "slug": "test-two-versions-of-a-prototype",
+  "group": "test",
+  "title": "Test two versions of a prototype",
+  "metaTitle": "Test two versions of a prototype with real people · Aero",
+  "description": "Run a recorded test on version one, update the site, then run a second test on version two with new people and compare what they said.",
+  "answer": "To test two versions of a prototype, run a test on the first version, update the site, then start a second test on the new version with different people. Each test keeps a copy of the site as it was, so the first one stays as it was.",
+  "facts": [
+   "Each test keeps its own copy",
+   "Use different testers for each"
+  ],
+  "needs": [
+   "A prototype that is live on Aero",
+   "An Aero account",
+   "Two small groups of testers"
+  ],
+  "steps": [
+   {
+    "name": "Test the first version",
+    "text": "Start a test on your site and send the test link to your first group. Write down the one or two things you want to change."
+   },
+   {
+    "name": "Update the site",
+    "text": "Publish your changes to the same site. Tests you already started keep the version they were made from."
+   },
+   {
+    "name": "Start a second test",
+    "text": "On the site’s page, press Test this site, or start a new test and pick One of your sites. The new test copies the updated version."
+   },
+   {
+    "name": "Send it to different people",
+    "text": "Someone who tried the first version already knows the way round. Use a new group so the second round is a fair test."
+   },
+   {
+    "name": "Compare the two rounds",
+    "text": "Open the summaries from each test side by side. Look at whether the places people got stuck in the first round still show up in the second."
+   }
+  ],
+  "alt": {
+   "h": "Want to go back to the first version?",
+   "p": "You can roll the site back to an earlier version. Your tests keep their own copies either way."
+  },
+  "gets": [
+   "A recording of each tester’s browser tab and their voice",
+   "A transcript and a summary of every session",
+   "A test for each version, so rounds stay separate"
+  ],
+  "faq": [
+   [
+    "Does updating the site change my first test?",
+    "No. A test keeps a copy of the site as it was, so updating the site later doesn’t change it."
+   ],
+   [
+    "Can the same people test both versions?",
+    "You can, but their second session is not a fresh read. Use new people when you can."
+   ],
+   [
+    "How many sessions do I need?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ]
+  ],
+  "related": [
+   "roll-back-to-an-earlier-version",
+   "update-a-published-site",
+   "find-what-to-fix-first"
+  ],
+  "next": null,
+  "cta": "Test your next version"
  }
 ]
