@@ -74,11 +74,11 @@ const pageJs = script === "home" ? homeJs : script === "site" ? siteJs : null;
     />
     {copy && <script type="application/json" id="copy" set:html={JSON.stringify(copy).replace(/</g, "\\u003c")} />}
     {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j).replace(/</g, "\\u003c")} />)}
-    <!-- Privacy-friendly analytics by Plausible -->
-    <script is:inline async src="https://plausible.io/js/pa-7bQoz7MUupl7CnT9H6uIJ.js"></script>
+    <!-- Privacy-friendly analytics by Plausible, served from aeroapp.ai (figmaApp vercel.json rewrites /p/s.js and /api/p/e) so blockers do not hide visitors -->
+    <script is:inline async src="/p/s.js"></script>
     <script is:inline>
       window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-      plausible.init()
+      plausible.init({ endpoint: "/api/p/e" })
     </script>
   </head>
   <body class={bodyClass}>
