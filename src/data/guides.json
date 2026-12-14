@@ -2593,5 +2593,333 @@
    "slug": "watch-a-user-test-recording"
   },
   "cta": "Test your project"
+ },
+ {
+  "slug": "publish-a-claude-design-project",
+  "group": "publish",
+  "title": "Publish a Claude Design project",
+  "metaTitle": "Publish a Claude Design project at its own address · Aero",
+  "description": "Export a Claude Design project as a zip and drop it into Aero. It is live at its own aeroapp.ai address in seconds, with no build step.",
+  "answer": "To publish a Claude Design project on Aero, export it as a .zip from Claude Design, go to New site in Aero, pick Upload HTML and drop the zip in. There is no Claude Design integration.",
+  "facts": [
+   "Free plan works",
+   "No integration needed",
+   "No build step"
+  ],
+  "needs": [
+   "A project in Claude Design",
+   "An Aero account (free)"
+  ],
+  "steps": [
+   {
+    "name": "Export the project",
+    "text": "In Claude Design, open your project, choose Export in the top right, and pick Download as .zip."
+   },
+   {
+    "name": "Start a new site in Aero",
+    "text": "Go to Sites, New site, and pick Upload HTML."
+   },
+   {
+    "name": "Drop in the zip",
+    "text": "Drop the zip in. Aero needs index.html at the top of the zip, not inside another folder. If your export has its main page under another name, check the files before you drop it in."
+   },
+   {
+    "name": "Publish and open the site",
+    "text": "Press Publish. The site is live in seconds and Aero opens its page: the address, a preview and its versions."
+   }
+  ],
+  "alt": {
+   "h": "Prefer to let a coding agent do it?",
+   "p": "Open the export in Claude Code, Cursor or Codex. In Aero, go to New site, From Claude or ChatGPT, copy the prompt and paste it there. The prompt tells the agent to zip the output and send it to Aero."
+  },
+  "gets": [
+   "A live site at its own aeroapp.ai address",
+   "A static copy of the export. Your project in Claude Design doesn’t change",
+   "Every version kept, so you can go back",
+   "On the free plan, sites stay live for 7 days"
+  ],
+  "faq": [
+   [
+    "Is there a Claude Design integration?",
+    "No. Aero doesn’t connect to Claude Design. You export the project and upload it."
+   ],
+   [
+    "Does my Claude Design project change?",
+    "No. Aero hosts a copy of the exported files. Your project stays as it is."
+   ],
+   [
+    "How do I update the site?",
+    "Export the project again. On the site’s page, drop the new zip on Drop files. It becomes the next version at the same address, and Aero keeps the old ones."
+   ],
+   [
+    "Can I keep it private?",
+    "Add a password on Basic and up, so only people you give it to can open it."
+   ],
+   [
+    "How long does a free site stay live?",
+    "7 days, counted from when your first site goes live. Then it goes offline and keeps its address. Paid plans keep sites live, from $3 a month with a 7-day free trial."
+   ]
+  ],
+  "related": [
+   "user-test-a-claude-design-project",
+   "publish-a-claude-artifact",
+   "publish-an-html-site-or-zip",
+   "update-a-published-site"
+  ],
+  "next": {
+   "slug": "user-test-a-claude-design-project"
+  },
+  "cta": "Publish your Claude Design project"
+ },
+ {
+  "slug": "user-test-a-claude-design-project",
+  "group": "test",
+  "title": "User test a Claude Design project",
+  "metaTitle": "User test a Claude Design project with real people · Aero",
+  "description": "Publish your Claude Design export on Aero, send one test link, and get each tester’s recording, transcript and summary. Free plan works.",
+  "answer": "To user test a Claude Design project, export it as a zip, publish it on Aero, then start a test on the site and send the test link. Each tester’s browser tab and voice are recorded, with a transcript and summary.",
+  "facts": [
+   "Free plan works",
+   "No integration needed"
+  ],
+  "needs": [
+   "A Claude Design project, published on Aero (see the publish guide)",
+   "An Aero account (free)",
+   "A few people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Publish it on Aero",
+    "text": "Follow the guide to publishing a Claude Design project on Aero. It takes a few minutes."
+   },
+   {
+    "name": "Start a test on the site",
+    "text": "On the site’s page, press Test this site. Or go to Tests, start a new test and pick One of your sites."
+   },
+   {
+    "name": "Add tasks (optional)",
+    "text": "Add a few short tasks. With no tasks, testers explore freely and the review sums up the whole session."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Press Copy test link and send it to your testers. They open it on their own computer, allow their microphone and the tab, and talk through what they do."
+   },
+   {
+    "name": "Review the sessions",
+    "text": "Each session shows up in Sessions when the tester finishes. The transcript and summary follow: about a minute for a short session, longer for a long one."
+   }
+  ],
+  "alt": {
+   "h": "Testing a design that is only a mockup?",
+   "p": "If you have it as a Figma prototype instead, paste its link into a new test and pick From Figma. No publishing needed."
+  },
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Do testers need an account?",
+    "No. They open the test link, allow their microphone and the tab, and start."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "Can people test on a phone?",
+    "Not a site test. Aero records the tab, which phones and tablets can’t share, so testers are asked to open the link on a computer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Is there a Claude Design integration?",
+    "No. Aero doesn’t connect to Claude Design. You export the project, publish it, then test the site."
+   ]
+  ],
+  "related": [
+   "publish-a-claude-design-project",
+   "user-test-an-ai-built-prototype",
+   "write-user-test-tasks",
+   "send-a-user-test-link"
+  ],
+  "next": {
+   "slug": "watch-a-user-test-recording"
+  },
+  "cta": "Test your Claude Design project"
+ },
+ {
+  "slug": "publish-a-figma-make-app",
+  "group": "publish",
+  "title": "Publish a Figma Make app",
+  "metaTitle": "Publish a Figma Make app on its own address · Aero",
+  "description": "Download the code of a Figma Make file, build it, and drop the output into Aero. It is live at its own aeroapp.ai address. No integration needed.",
+  "answer": "To publish a Figma Make app on Aero, download its code from Make, build it into static files, and drop the output folder or a zip of it into Aero. There is no Figma Make integration.",
+  "facts": [
+   "Free plan works",
+   "No integration needed"
+  ],
+  "needs": [
+   "Your Figma Make file, with a seat that can download its code",
+   "Node.js on your computer, to build it (or a coding agent that does it for you)",
+   "An Aero account (free)"
+  ],
+  "steps": [
+   {
+    "name": "Download the code from Figma Make",
+    "text": "In your Make file, open the Code view and press Download code. You get a zip of the project’s files."
+   },
+   {
+    "name": "Build it into static files",
+    "text": "A Make project is code, not finished pages, so it needs a build first. Unzip it, and in the project folder run npm install and then npm run build. The output folder (often called dist) is what Aero hosts."
+   },
+   {
+    "name": "Start a new site in Aero",
+    "text": "Go to Sites, New site, and pick Upload HTML."
+   },
+   {
+    "name": "Drop in the build folder",
+    "text": "Drop the build folder, or a zip of it, with index.html at the top."
+   },
+   {
+    "name": "Publish and open the site",
+    "text": "Press Publish. The site is live in seconds and Aero opens its page: the address, a preview and its versions."
+   }
+  ],
+  "alt": {
+   "h": "Prefer to let a coding agent do it?",
+   "p": "Open the downloaded project in Claude Code, Cursor or Codex. In Aero, go to New site, From Claude or ChatGPT, copy the prompt and paste it there. The prompt tells the agent to build the project, zip the output and send it to Aero. Nothing to install."
+  },
+  "gets": [
+   "A live site at its own aeroapp.ai address",
+   "A static copy of your build. The file in Figma Make doesn’t change",
+   "Every version kept, so you can go back",
+   "On the free plan, sites stay live for 7 days"
+  ],
+  "faq": [
+   [
+    "Is there a Figma Make integration?",
+    "No. Aero doesn’t connect to Figma Make. You download the code, build it, and upload the result, or let a coding agent do those steps."
+   ],
+   [
+    "Why not just use the link Make gives me?",
+    "You can publish from Make itself. Publishing on Aero adds one thing: you can start a user test on the site and get recordings, transcripts and summaries."
+   ],
+   [
+    "Does my Make file change?",
+    "No. Aero hosts a copy of the built files. Your file in Figma Make stays as it is."
+   ],
+   [
+    "Can I keep it private?",
+    "Add a password on Basic and up, so only people you give it to can open it."
+   ],
+   [
+    "How long does a free site stay live?",
+    "7 days, counted from when your first site goes live. Then it goes offline and keeps its address. Paid plans keep sites live, from $3 a month with a 7-day free trial."
+   ]
+  ],
+  "related": [
+   "user-test-a-figma-make-app",
+   "publish-a-lovable-app",
+   "publish-an-html-site-or-zip",
+   "update-a-published-site"
+  ],
+  "next": {
+   "slug": "user-test-a-figma-make-app"
+  },
+  "cta": "Publish your Figma Make app"
+ },
+ {
+  "slug": "user-test-a-figma-make-app",
+  "group": "test",
+  "title": "User test a Figma Make app",
+  "metaTitle": "User test a Figma Make app with real people · Aero",
+  "description": "Publish your Figma Make app on Aero, send one test link, and get each tester’s recording, transcript and summary. Free plan works.",
+  "answer": "To user test a Figma Make app, download its code, build it, publish the output on Aero, then start a test on the site and send the test link. Each tester’s browser tab and voice are recorded, with a transcript and summary.",
+  "facts": [
+   "Free plan works",
+   "No integration needed"
+  ],
+  "needs": [
+   "A Figma Make app published on Aero (see the publish guide)",
+   "An Aero account (free)",
+   "A few people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Publish it on Aero",
+    "text": "Follow the guide to publishing a Figma Make app on Aero. It takes a few minutes."
+   },
+   {
+    "name": "Start a test on the site",
+    "text": "On the site’s page, press Test this site. Or go to Tests, start a new test and pick One of your sites."
+   },
+   {
+    "name": "Add tasks (optional)",
+    "text": "Add a few short tasks. With no tasks, testers explore freely and the review sums up the whole session."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Press Copy test link and send it to your testers. They open it on their own computer, allow their microphone and the tab, and talk through what they do."
+   },
+   {
+    "name": "Review the sessions",
+    "text": "Each session shows up in Sessions when the tester finishes. The transcript and summary follow: about a minute for a short session, longer for a long one."
+   }
+  ],
+  "alt": {
+   "h": "Testing a Figma design rather than a Make app?",
+   "p": "Share the prototype with Anyone can view, paste its link into a new test and pick From Figma. No publishing needed."
+  },
+  "gets": [
+   "A recording of the tester’s browser tab and their voice",
+   "A transcript and a summary of each session, with the moments they got stuck",
+   "Insights across sessions once two are analysed",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Do testers need an account?",
+    "No. They open the test link, allow their microphone and the tab, and start."
+   ],
+   [
+    "Does Aero find testers for me?",
+    "No. Bring your own testers: friends, clients, colleagues or classmates."
+   ],
+   [
+    "What is recorded?",
+    "The tester’s browser tab and their voice. Never their camera, and not their mouse pointer."
+   ],
+   [
+    "Can people test on a phone?",
+    "Not a site test. Aero records the tab, which phones and tablets can’t share, so testers are asked to open the link on a computer."
+   ],
+   [
+    "How many sessions do I get?",
+    "Free has 3 test sessions, Basic 5, Solo 10 and Pro 20. They are a total on your plan, not a monthly allowance. Transcripts and summaries are on every plan."
+   ],
+   [
+    "Is there a Figma Make integration?",
+    "No. Aero doesn’t connect to Figma Make. You publish the built files, then test the site."
+   ]
+  ],
+  "related": [
+   "publish-a-figma-make-app",
+   "user-test-a-figma-prototype",
+   "write-user-test-tasks",
+   "send-a-user-test-link"
+  ],
+  "next": {
+   "slug": "watch-a-user-test-recording"
+  },
+  "cta": "Test your Figma Make app"
  }
 ]
