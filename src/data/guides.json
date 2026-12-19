@@ -2988,9 +2988,9 @@
   ],
   "related": [
    "move-a-figma-sites-site-to-aero",
+   "keep-your-domain-when-figma-sites-closes",
    "publish-a-figma-make-app",
-   "put-a-prototype-on-your-own-domain",
-   "publish-an-html-site-or-zip"
+   "put-a-prototype-on-your-own-domain"
   ],
   "next": {
    "slug": "move-a-figma-sites-site-to-aero"
@@ -3075,6 +3075,72 @@
   ],
   "next": {
    "slug": "user-test-a-figma-make-app"
+  },
+  "cta": "Publish your site on Aero"
+ },
+ {
+  "slug": "keep-your-domain-when-figma-sites-closes",
+  "group": "publish",
+  "title": "Keep your domain when Figma Sites closes",
+  "metaTitle": "Keep your domain when Figma Sites closes · Aero",
+  "description": "Figma Sites closes on 1 Feb 2027. Keep your custom domain or figma.site address: transfer it to Make, or point it at a new host in time.",
+  "answer": "Moving a Figma Sites site to Figma Make does not move its address. After you review and publish the Make site, open Publish in the original Sites file and choose Transfer domain. It is permanent and unpublishes the old site. To host elsewhere, point your domain at the new site before 1 February 2027.",
+  "facts": [
+   "Deadline: 1 February 2027",
+   "Works for custom domains and figma.site addresses"
+  ],
+  "needs": [
+   "Edit access to the Sites file",
+   "Access to your domain's DNS settings, if you host elsewhere"
+  ],
+  "steps": [
+   {
+    "name": "Move the site to Make and publish it",
+    "text": "Press Move to Make in the Sites file, review every page, then publish in Make. Figma says to do this before deciding about the domain."
+   },
+   {
+    "name": "Choose Transfer domain",
+    "text": "Go back to the original Sites file, open Publish, and choose Transfer domain below the URL. It works for custom domains and figma.site addresses."
+   },
+   {
+    "name": "Or point the domain at a new host",
+    "text": "If you host somewhere else, such as Aero, change your domain's records to the new site before 1 February 2027 so it does not go down. A custom domain on Aero is on the Solo plan."
+   },
+   {
+    "name": "If it says already claimed",
+    "text": "Contact Figma support with links to the Sites file, the Make file and the address you want to keep."
+   }
+  ],
+  "alt": {
+   "h": "Not sure which route?",
+   "p": "Read the guide on what to do before 1 February. It covers moving to Make, keeping a copy, and hosting the built files yourself."
+  },
+  "gets": [
+   "Your address kept after 1 February",
+   "No downtime if you point it in time"
+  ],
+  "faq": [
+   [
+    "Is my domain moved with the site?",
+    "No. Figma says your custom domain or figma.site address is not moved automatically. You transfer it separately."
+   ],
+   [
+    "Can I undo Transfer domain?",
+    "Figma says it is permanent. It moves the address to the Make file and unpublishes the original Sites site."
+   ],
+   [
+    "Can I use my domain on Aero instead?",
+    "Yes, if the site is a static build. Custom domains are on the Solo plan, and you point your domain's records at Aero."
+   ]
+  ],
+  "related": [
+   "is-figma-sites-shutting-down",
+   "move-a-figma-sites-site-to-aero",
+   "put-a-prototype-on-your-own-domain",
+   "publish-a-figma-make-app"
+  ],
+  "next": {
+   "slug": "move-a-figma-sites-site-to-aero"
   },
   "cta": "Publish your site on Aero"
  }
