@@ -2990,7 +2990,9 @@
    "move-a-figma-sites-site-to-aero",
    "keep-your-domain-when-figma-sites-closes",
    "publish-a-figma-make-app",
-   "put-a-prototype-on-your-own-domain"
+   "put-a-prototype-on-your-own-domain",
+   "figma-sites-alternative-html-hosting",
+   "test-a-figma-sites-rebuild"
   ],
   "next": {
    "slug": "move-a-figma-sites-site-to-aero"
@@ -3143,5 +3145,224 @@
    "slug": "move-a-figma-sites-site-to-aero"
   },
   "cta": "Publish your site on Aero"
+ },
+ {
+  "slug": "figma-sites-alternative-html-hosting",
+  "group": "publish",
+  "title": "Figma Sites alternative: host your site on Aero",
+  "metaTitle": "Figma Sites alternative: host an HTML site · Aero",
+  "description": "Figma Sites closes on 1 February 2027. Host your built site as static files on Aero, with a custom domain, every version kept and optional user tests.",
+  "answer": "If your Figma Sites website is mostly pages and design, with no CMS, you can host it as static files on Aero. Move it to Figma Make, download the code, build it and upload the build. Aero hosts static files only and has no CMS, so a site that depends on one needs a different home. Free to start, paid plans from $3 a month.",
+  "facts": [
+   "Static sites only, no CMS",
+   "Free plan works"
+  ],
+  "needs": [
+   "A Figma Sites file, moved to Make before 1 February",
+   "An Aero account (free)"
+  ],
+  "steps": [
+   {
+    "name": "Decide if it fits",
+    "text": "A marketing page, portfolio or landing page without a CMS fits. A site whose content lives in a CMS does not, because Aero serves static files only."
+   },
+   {
+    "name": "Move the site to Figma Make",
+    "text": "In the Sites file press Move to Make. Figma says the move is free and takes about 3 to 15 minutes. Check every page afterwards."
+   },
+   {
+    "name": "Download and build the code",
+    "text": "In Make, open the Code view and press Download code. Build it with npm install and npm run build, or ask a coding agent to do it."
+   },
+   {
+    "name": "Upload the build to Aero",
+    "text": "In Aero go to Sites, New site, Upload HTML, and drop in the build folder or a zip. Press Publish."
+   },
+   {
+    "name": "Point your domain",
+    "text": "Custom domains are on the Solo plan. Point your domain at Aero before 1 February so the address never goes down."
+   }
+  ],
+  "alt": {
+   "h": "Not sure it fits?",
+   "p": "If you need a CMS, check the guide on what happens on 1 February first. Figma's own route is Make, and other site builders have a CMS."
+  },
+  "gets": [
+   "A static copy of your site at an aeroapp.ai address",
+   "Your own domain on the Solo plan",
+   "Every version kept, so you can go back",
+   "A user test on the live site if you want one"
+  ],
+  "faq": [
+   [
+    "Why host on Aero and not stay on Figma?",
+    "Figma ends Sites on 1 February 2027. Aero hosts static files, keeps every version, and can run a user test on the same site. It has no CMS and does not build sites."
+   ],
+   [
+    "Does it cost anything?",
+    "The free plan works, with sites live for 7 days. Paid plans keep sites live, from $3 a month with a 7-day free trial."
+   ],
+   [
+    "Can I keep my domain?",
+    "Yes, on the Solo plan, by pointing the domain at Aero. If you move to Make instead, Figma has a separate Transfer domain step."
+   ],
+   [
+    "What about my CMS content?",
+    "Make moves it into a Payload CMS, which needs a backend. A static host cannot run it, so those sites need a different host."
+   ]
+  ],
+  "related": [
+   "is-figma-sites-shutting-down",
+   "move-a-figma-sites-site-to-aero",
+   "keep-your-domain-when-figma-sites-closes",
+   "publish-an-html-site-or-zip"
+  ],
+  "next": {
+   "slug": "move-a-figma-sites-site-to-aero"
+  },
+  "cta": "Host your site on Aero"
+ },
+ {
+  "slug": "test-a-figma-sites-rebuild",
+  "group": "test",
+  "title": "Test your rebuilt Figma Sites site with real people",
+  "metaTitle": "Test your Figma Sites move before 1 Feb · Aero",
+  "description": "Make rebuilds your Figma Sites site with AI, so it may not match. Publish it, send a test link and watch real people use it before you switch your domain.",
+  "answer": "Figma tells you to review every page after the move to Make, because Make rebuilds the site with AI. A quick user test shows what a review misses. Publish the rebuilt site on Aero, start a test, send the link, and watch each tester's recording before you transfer your domain.",
+  "facts": [
+   "Free plan works",
+   "No integration needed"
+  ],
+  "needs": [
+   "Your rebuilt site, built and published on Aero",
+   "An Aero account (free)",
+   "A few people to send the link to"
+  ],
+  "steps": [
+   {
+    "name": "Publish the rebuilt site on Aero",
+    "text": "Follow the guide to moving a Figma Sites site to Aero. Move it to Make, download the code, build it and upload the build."
+   },
+   {
+    "name": "Start a test on the site",
+    "text": "On the site's page press Test this site. Or go to Tests, start a new test and pick One of your sites."
+   },
+   {
+    "name": "Add a few tasks",
+    "text": "Ask testers to do what visitors do: find your work, open a page, contact you. With no tasks they explore freely."
+   },
+   {
+    "name": "Send the test link",
+    "text": "Press Copy test link and send it. Testers open it on their own computer, allow their microphone and the tab, and talk through what they do."
+   },
+   {
+    "name": "Fix, then move your domain",
+    "text": "Watch the sessions, fix what tripped people up, and only then point or transfer your domain."
+   }
+  ],
+  "alt": {
+   "h": "Staying on Figma Make?",
+   "p": "You can still test the Make site. Publish it on Aero as a static build, or test the design first from a Figma prototype link."
+  },
+  "gets": [
+   "A recording of each tester's browser tab and voice",
+   "A transcript and a summary of each session",
+   "The moments people got stuck",
+   "A test link that works without an account"
+  ],
+  "faq": [
+   [
+    "Why test a rebuilt site?",
+    "Make rebuilds with AI, so layouts, forms and animations can differ from the original. Figma says to check every page."
+   ],
+   [
+    "Does it cost anything?",
+    "The free plan includes 3 test sessions. Paid plans have more, from $3 a month."
+   ],
+   [
+    "Do my testers need an account?",
+    "No. They open the link, allow their microphone and the tab, and talk."
+   ],
+   [
+    "Can I test before I move my domain?",
+    "Yes. That is the point. Your old site stays live until you transfer the address."
+   ]
+  ],
+  "related": [
+   "move-a-figma-sites-site-to-aero",
+   "user-test-an-html-site",
+   "write-user-test-tasks",
+   "send-a-user-test-link"
+  ],
+  "next": {
+   "slug": "user-test-an-html-site"
+  },
+  "cta": "Test your rebuilt site"
+ },
+ {
+  "slug": "figma-sites-vs-aero",
+  "group": "publish",
+  "title": "Figma Sites vs Aero",
+  "metaTitle": "Figma Sites vs Aero: hosting compared · Aero",
+  "description": "Figma Sites closes on 1 February 2027. How it compares with Aero, which hosts static sites and runs user tests, and when each is the right choice.",
+  "answer": "Figma Sites builds websites and closes on 1 February 2027. Aero does not build sites. It hosts the static files you already have, keeps every version, and can run a user test on them. If you need a CMS or a site builder, Aero is not it. If you need a place to keep a finished site online, it is.",
+  "facts": [
+   "Aero has no CMS",
+   "Sites closes 1 Feb 2027"
+  ],
+  "needs": [
+   "A finished static site, or a Figma prototype to test"
+  ],
+  "steps": [
+   {
+    "name": "Check what you have",
+    "text": "A finished, static site fits Aero. A site whose content lives in a CMS does not."
+   },
+   {
+    "name": "Pick your route",
+    "text": "Move to Make with Figma's free tool, host the built files on Aero, or rebuild in another site builder."
+   },
+   {
+    "name": "Move your domain last",
+    "text": "Once the new site is live, move or point your domain. Figma's Transfer domain is permanent."
+   }
+  ],
+  "alt": {
+   "h": "Need a CMS?",
+   "p": "Aero has none. Figma's route is Make, which uses a Payload CMS, or use another site builder."
+  },
+  "gets": [
+   "A clear view of which tool does which job",
+   "A static home for a finished site",
+   "Every version kept, and the option to run a user test"
+  ],
+  "faq": [
+   [
+    "Is Aero a Figma Sites replacement?",
+    "For hosting a finished static site, yes. It does not build sites or run a CMS."
+   ],
+   [
+    "Which is cheaper?",
+    "Aero has a free plan and paid plans from $3 a month. Figma has not stated Sites pricing on its closing pages, and Make hosting is free for now."
+   ],
+   [
+    "Can I test the site with real users?",
+    "Yes. Aero starts a test on any site you host and records each tester's tab and voice."
+   ],
+   [
+    "What happens on 1 February 2027?",
+    "Sites files that have not moved go offline and can no longer be opened."
+   ]
+  ],
+  "related": [
+   "is-figma-sites-shutting-down",
+   "figma-sites-alternative-html-hosting",
+   "move-a-figma-sites-site-to-aero",
+   "keep-your-domain-when-figma-sites-closes"
+  ],
+  "next": {
+   "slug": "figma-sites-alternative-html-hosting"
+  },
+  "cta": "Host your site on Aero"
  }
 ]
