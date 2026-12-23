@@ -2,12 +2,12 @@
  "meta.title": "Aero: publish a prototype, test it, get findings",
  "meta.desc": "Put a Claude, Figma or HTML prototype online, send one test link, and get recordings, transcripts and what to fix first. Free to start.",
  "p1.h1": [
-  "From an idea you had today",
-  "to findings for your team"
+  "Publish your prototype,",
+  "test it with real people"
  ],
- "p1.lead": ", send one test link, and get findings: what to fix first, and the quotes to play.",
- "hero.made.sr": "Publish your Claude artifact, Figma prototype, Lovable app or HTML site.",
- "hero.made.a": "Publish your",
+ "p1.lead": ". Send one test link, and get findings: what to fix first, and the quotes to play.",
+ "hero.made.sr": "Start with your Claude artifact, Figma prototype, Lovable app or HTML site.",
+ "hero.made.a": "Start with your",
  "hero.made": [
   "Claude artifact",
   "Figma prototype",

@@ -1,6 +1,6 @@
 ---
 brand-sync: figmaApp docs/brand is the source. Copy this file unchanged to aero-landing-page/docs/brand/.
-version: 2026-11-22.1
+version: 2026-12-23.1
 ---
 
 # Aero brand and product decisions
@@ -22,7 +22,7 @@ The running log of what Duane decided, newest first. Add a line whenever he deci
 - The shared /admin for Aero and Figmafolio gets tabs and acquisition, website and search views (plan in the project doc "Shared admin improvements"); built one PR at a time, each flagged before merge.
 
 ## 6 Nov 2026: design rounds 3 to 8 (built in #330 to #335)
-- Homepage hero: "From an idea you had today / to findings for your team.", with a rotating subhead: Publish your [Claude artifact / Figma prototype / Lovable app / HTML site], send one test link, and get findings (aero-landing-page #28). The order stays Publish, Test, Review.
+- Homepage hero: "Publish your prototype, / test it with real people.", with a rotating subhead: Start with your [Claude artifact / Figma prototype / Lovable app / HTML site]. Send one test link, and get findings (decided 23 Dec 2026, replaces "From an idea you had today / to findings for your team."). The order stays Publish, Test, Review.
 - Hero video: no WhatsApp and no cursor. Publish about 14 s, Test about 17 s, Review about 21 s. The classic video stays behind ?hero=classic.
 - Homepage pricing is four short plan cards; the competitor comparison lives on the pricing page.
 - SEO guides come from one template (src/data/guides.json), grouped Publish, Test and Review, and every claim is checked against the app (#29).
@@ -48,7 +48,7 @@ The running log of what Duane decided, newest first. Add a line whenever he deci
 - Owners can relabel findings (kind, severity, Not a finding). It is stored as labelOverrides, shown as "Changed by you", and the analysis is never edited.
 - Transcript wait copy: "About a minute for a short session, longer for a long one."
 - Tester (#330): the permission card is titled "Allow recording", with "Microphone" and "Screen recording" rows that each have an Allow button, and the hint "In Chrome's list, pick this tab, then press Share." The pill says "Recording".
-- The tester panel drags freely, with a grip and a "Drag to move" tip. It has no ⋯ menu when there are no tasks, and a new task arrives large with a ring.
+- The tester panel drags freely, with a grip and a "Drag to move" tip. It has no ⋯ menu when there are no tasks, and a new task shows a short ring in place. The panel never moves or resizes by itself: no fly to the centre (decided 25 Nov 2026).
 - Stopping the share asks "You stopped sharing. Are you finished?". The ending is "Thank you" first, then Saving the last part / Saved / Not saved with Try again.
 - Security (#327): published sites send a Permissions-Policy that blocks local-network access, so visitors never get Chrome's "apps and services on this device" prompt.
 
