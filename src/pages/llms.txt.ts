@@ -32,6 +32,7 @@ People who make prototypes with AI tools or Figma and want to see real people us
 - [Features](${SITE}/features): every feature, grouped by step.
 - [Use cases](${SITE}/use-cases): who uses Aero and for what.
 - [How Aero turns test sessions into findings](${SITE}/features/how-findings-are-made): how a session becomes a transcript, a summary and a list of problems.
+- [Recordings and privacy](${SITE}/features/recordings-and-privacy): what a test records, who can see it and how long it is kept.
 
 ## How do I put a prototype online?
 
@@ -52,10 +53,10 @@ ${list((g) => g.group === "review")}
 ## How much does Aero cost?
 
 Prices are in US dollars, monthly. Full details and a comparison with other tools are on [the pricing page](${SITE}/pricing).
-- Free, $0: recordings, transcripts and summaries, 3 test sessions, sites stay live for 7 days.
-- Basic, $3: 5 test sessions, your own aeroapp.ai address, password protection, custom favicon, no Aero badge.
-- Solo, $6: 10 test sessions, plus a custom domain and site analytics.
-- Pro, $19: 20 test sessions, plus priority support.
+- Free, $0: recordings, transcripts and summaries, 3 test sessions at a time, sites stay live for 7 days.
+- Basic, $3: 5 test sessions at a time, your own aeroapp.ai address, password protection, custom favicon, no Aero badge.
+- Solo, $6: 10 test sessions at a time, plus a custom domain and site analytics.
+- Pro, $19: 20 test sessions at a time, plus priority support.
 - Paid plans have a 7-day free trial, no call and no contract. The session numbers are totals on a plan, not monthly allowances.
 - Checkout may show a regional price.
 

@@ -65,7 +65,7 @@
       "name": "Is there a free plan?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "Yes. Free has 3 test sessions with recordings, transcripts and summaries, and your sites stay live for 7 days."
+       "text": "Yes. Free has 3 test sessions at a time, with recordings, transcripts and summaries, and your sites stay live for 7 days."
       }
      },
      {
@@ -89,7 +89,7 @@
       "name": "What counts as a test session?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "One person taking one of your tests. Today the number on your plan is a total of sessions stored, not a monthly allowance."
+       "text": "One person taking one of your tests. Today the number on your plan is how many sessions you can keep at one time, not a monthly allowance. Delete one to free a space."
       }
      },
      {

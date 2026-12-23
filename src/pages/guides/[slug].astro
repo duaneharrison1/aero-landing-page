@@ -40,7 +40,7 @@ const signup = link("@signup");
     {related.length > 0 && <div class="s-rel"><h2 class="site-h3">Related guides</h2><div class="s-gcards"><Fragment set:html={related.map((r) => cardHtml(r!, true)).join("")} /></div></div>}
   </div></section>
   <section class="s-close-w"><div class="site-wrap"><div class="site-band w-hero s-close">
-    <div><h2 class="site-h2">{g.cta}<span class="hd-dot">.</span></h2><p class="site-lead">Free to start. 3 test sessions with recordings included.</p></div>
+    <div><h2 class="site-h2">{g.cta}<span class="hd-dot">.</span></h2><p class="site-lead">Free to start. 3 test sessions at a time, with recordings included.</p></div>
     <div class="s-ctas"><a class="btn g3 md" href={signup} data-glass-v3="primary" data-fill="rgba(29,29,31,.8)"><span>Start free</span></a><a class="btn g3 md" href="/pricing" data-glass-v3="secondary"><span>See pricing</span></a></div></div>
   </div></section>
 </SiteLayout>
