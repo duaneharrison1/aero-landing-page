@@ -1,0 +1,49 @@
+---
+// Plain-words page on what a test records, who can see it and how long it stays. Every line was checked against the app
+// code (figmaApp: functions/index.js, firestore.rules, storage.rules) on 23 Dec 2026. If the app changes, change this.
+// The legal policy is the app's /privacy page.
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import "../../styles/website/site-page.css";
+import { ICON } from "../../lib/guides";
+
+const sections = [
+  ["What gets recorded", [
+    "The tester's voice, and the tab or screen they agree to share. Their browser asks them first, and nothing is recorded until they allow it.",
+    "If a test records the whole screen, the tester is warned to close anything private first.",
+    "Testers do not need an account.",
+  ]],
+  ["What happens to a recording", [
+    "It is stored with Google Firebase.",
+    "The audio is sent to AssemblyAI to be turned into a transcript.",
+    "The transcript text is sent through OpenRouter to an AI model, which writes the summary and the list of problems.",
+  ]],
+  ["Who can see it", [
+    "Sessions are listed only in the account that made the test.",
+    "Aero's admin can also open them, for support.",
+    "Each recording file has its own long private link. Anyone who has that link can open the file, so share it with care.",
+  ]],
+  ["How long it is kept", [
+    "While you have a paid plan or a trial, sessions are kept until you delete them.",
+    "On the free plan, sessions and recordings can be deleted from about 14 days after your first site. Download anything you want to keep.",
+    "After a paid plan ends, they can be deleted after 7 days (Basic) or 30 days (Solo and Pro).",
+    "To remove one recording yourself, open the session and delete it from that page.",
+  ]],
+  ["What to tell your testers", [
+    "Say who you are and what the recording is for.",
+    "Ask them to close private tabs and messages before they start.",
+    "Ask them not to say passwords or personal details out loud.",
+  ]],
+];
+---
+<SiteLayout title="What Aero records in a user test, and who sees it" description="What a test on Aero records, where it goes, who can see it, how long it is kept and how to delete it, in plain words." bodyClass="site s-page" script="site">
+  <section class="s-hero s-task-hero"><div class="site-wrap s-narrow">
+    <h1 class="site-h1 s-h1-task">Recordings and privacy<span class="hd-dot">.</span></h1>
+    <p class="site-lead s-answer">A test on Aero records the tester's voice and what they share of their screen, then makes a transcript and summary. Here is where that goes, who can see it and how long it stays.</p>
+  </div></section>
+  <section><div class="site-wrap s-narrow">
+    {sections.map(([h, items]) => (
+      <div class="s-need"><h2 class="site-h3">{h}</h2><ul>{(items as string[]).map((t) => <li><Fragment set:html={ICON.tick} />{t}</li>)}</ul></div>
+    ))}
+    <p class="site-body">The full legal text is in the <a href="https://aeroapp.ai/privacy">privacy policy</a>. Questions: support@aeroapp.ai. See also <a href="/features/how-findings-are-made">how findings are made</a>.</p>
+  </div></section>
+</SiteLayout>

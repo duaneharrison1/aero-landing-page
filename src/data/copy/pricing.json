@@ -16,7 +16,7 @@
    "",
    "To try the whole loop.",
    [
-    "3 test sessions",
+    "3 test sessions at a time",
     "Recordings included",
     "Transcripts and summaries",
     "Sites stay live for 7 days"
@@ -30,7 +30,7 @@
    "/month",
    "For a portfolio or a few tests.",
    [
-    "5 test sessions",
+    "5 test sessions at a time",
     "Your own aeroapp.ai address",
     "Password protection",
     "Custom favicon, no Aero badge"
@@ -44,7 +44,7 @@
    "/month",
    "For your own domain.",
    [
-    "10 test sessions",
+    "10 test sessions at a time",
     "Everything in Basic",
     "Custom domain",
     "Site analytics"
@@ -58,7 +58,7 @@
    "/month",
    "For regular testing.",
    [
-    "20 test sessions",
+    "20 test sessions at a time",
     "Everything in Solo",
     "Priority support"
    ],
@@ -66,7 +66,7 @@
    "7-day free trial"
   ]
  ],
- "plans.foot": "Prices in USD, set for your region. Test sessions are a total on your plan, not a monthly allowance.",
+ "plans.foot": "Prices in USD, set for your region. Test sessions are the number you can keep at one time, not a monthly allowance. Delete one to free a space.",
  "tbl.h2": "Every plan, side by side.",
  "tbl.rows": [
   [
@@ -222,7 +222,7 @@
   ]
  ],
  "cmp.notes": [
-  "¹ Aero’s sessions are a total on your plan, not a monthly allowance. The others reset each month or year, so the counts aren’t a straight comparison.",
+  "¹ Aero’s number is how many sessions you can keep at one time, not a monthly allowance. The others reset each month or year, so the counts aren’t a straight comparison.",
   "² Lookback sells yearly plans only: $299 a year, about $25 a month.",
   "³ $199 billed monthly; $166 a month when billed yearly. Lyssna Growth also includes unlimited unmoderated responses.",
   "⁵ Figma prototype tests also work on a phone, voice only; site and HTML tests need a computer.",
@@ -360,7 +360,7 @@
  "faq": [
   [
    "Is there a free plan?",
-   "Yes. Free has 3 test sessions with recordings, transcripts and summaries, and your sites stay live for 7 days."
+   "Yes. Free has 3 test sessions at a time, with recordings, transcripts and summaries, and your sites stay live for 7 days."
   ],
   [
    "How does the free trial work?",
@@ -372,7 +372,7 @@
   ],
   [
    "What counts as a test session?",
-   "One person taking one of your tests. Today the number on your plan is a total of sessions stored, not a monthly allowance."
+   "One person taking one of your tests. Today the number on your plan is how many sessions you can keep at one time, not a monthly allowance. Delete one to free a space."
   ],
   [
    "Why do I see a different price at checkout?",

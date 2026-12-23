@@ -235,7 +235,7 @@
   ],
   [
    "What do I get for free?",
-   "3 test sessions with recordings, transcripts and summaries, and sites that stay live for 7 days. Paid plans have a 7-day free trial."
+   "3 test sessions at a time, with recordings, transcripts and summaries, and sites that stay live for 7 days. Paid plans have a 7-day free trial."
   ]
  ],
  "close.h2": "Put it online. Find out what people think",
@@ -246,25 +246,25 @@
    "Free",
    "$0",
    "to start",
-   "3 test sessions, with recordings, transcripts and summaries. Sites stay live for 7 days."
+   "3 test sessions at a time, with recordings, transcripts and summaries. Sites stay live for 7 days."
   ],
   [
    "Basic",
    "$3",
    "a month",
-   "5 test sessions. Your own aeroapp.ai address, password protection, no Aero badge."
+   "5 test sessions at a time. Your own aeroapp.ai address, password protection, no Aero badge."
   ],
   [
    "Solo",
    "$6",
    "a month",
-   "10 test sessions. Adds your own domain and site analytics."
+   "10 test sessions at a time. Adds your own domain and site analytics."
   ],
   [
    "Pro",
    "$19",
    "a month",
-   "20 test sessions. Adds priority support."
+   "20 test sessions at a time. Adds priority support."
   ]
  ],
  "pr.fine": "Every paid plan: 7-day free trial, monthly, cancel any time."
