@@ -2926,8 +2926,8 @@
   "slug": "is-figma-sites-shutting-down",
   "group": "publish",
   "title": "Figma Sites is shutting down: what to do",
-  "metaTitle": "Is Figma Sites shutting down? What to do · Aero",
-  "description": "Figma Sites closes on 1 February 2027. Move to Figma Make, keep a copy, or host the built site on Aero. The steps, in order.",
+  "metaTitle": "Is Figma shutting down? Only Figma Sites is · Aero",
+  "description": "It is Figma Sites that closes, on 1 February 2027, not Figma itself. Unmoved sites go offline. What to do and your options, step by step.",
   "answer": "Yes. Figma says Sites is no longer available from 1 February 2027, and sites that have not moved to Figma Make go offline. Move each site to Make with Figma's free tool, review it, publish it, then transfer your address. If you would rather host the built files yourself, Aero can host a static build.",
   "facts": [
    "Deadline: 1 February 2027",
