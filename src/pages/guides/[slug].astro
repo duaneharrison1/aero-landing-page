@@ -22,6 +22,7 @@ const signup = link("@signup");
     <Fragment set:html={PILL[g.group]} /><h1 class="site-h1 s-h1-task">{g.title}<span class="hd-dot">.</span></h1>
     <p class="site-lead s-answer">{g.answer}</p>
     <p class="s-fine-row">{g.facts!.map((f) => <span><Fragment set:html={ICON.tick} />{f}</span>)}</p>
+    <div class="s-ctas s-hero-cta"><a class="btn g3 md" href={signup} data-glass-v3="primary" data-fill="rgba(29,29,31,.8)"><span>{g.cta}</span></a></div>
   </div></section>
   <section><div class="site-wrap s-narrow">
     <div class="s-need"><h2 class="site-h3">What you need</h2><ul>{g.needs!.map((n) => <li><Fragment set:html={ICON.tick} />{n}</li>)}</ul></div>
